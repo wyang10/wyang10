@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 ## Hi there 👋 I’m Audrey~ 🚀
 
 # About Me 🌱
-I'm a Cloud Data Engineer building scalable, reliable, and cost-efficient cloud data platforms.  
+I'm a Software Engineer building scalable, reliable, and cost-efficient cloud data platforms.  
 I specialize in turning raw, messy, multi-source data into trusted analytics layers and ML-ready pipelines  
 through a mix of modern ELT, streaming systems, and strong distributed systems fundamentals.
 
